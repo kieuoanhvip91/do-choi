@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<!-- Tủ đồ chơi: gấu bông + khối gỗ, pastel cam/vàng/kem -->
+<rect width="1024" height="1024" fill="#FBCB9A"/>
+<g fill="#C88A5A"><circle cx="380" cy="300" r="78"/><circle cx="644" cy="300" r="78"/><circle cx="512" cy="430" r="200"/><ellipse cx="512" cy="760" rx="230" ry="190"/></g>
+<g fill="#F3D2B0"><circle cx="380" cy="300" r="38"/><circle cx="644" cy="300" r="38"/><ellipse cx="512" cy="490" rx="92" ry="72"/><ellipse cx="512" cy="780" rx="130" ry="110"/></g>
+<g fill="#431407"><circle cx="440" cy="400" r="22"/><circle cx="584" cy="400" r="22"/><ellipse cx="512" cy="462" rx="30" ry="22"/></g>
+<rect x="110" y="740" width="200" height="200" rx="26" fill="#FFF3D6" stroke="#C2410C" stroke-width="14"/>
+<rect x="714" y="740" width="200" height="200" rx="26" fill="#FFE7A3" stroke="#C2410C" stroke-width="14"/>
+<text x="210" y="890" font-family="Arial Rounded MT Bold,Arial" font-weight="bold" font-size="150" fill="#C2410C" text-anchor="middle">A</text>
+<polygon fill="#C2410C" points="814,770 838,830 900,834 852,872 868,932 814,898 760,932 776,872 728,834 790,830"/>
+</svg>
