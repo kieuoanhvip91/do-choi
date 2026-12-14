@@ -118,7 +118,9 @@ function card(b){
     ${due?`<span class="tag ${due<=today()?'due':'rot'}">Luân phiên · đổi ${dm(due)}</span>`:''}
     ${!S.tab?'':b.shelf==='Luân phiên'?`<label class="ck"><input type="checkbox" onchange="pick(${b.id},this.checked)"> Cho lên kệ Hay chơi</label>`
       :due?`<label class="ck"><input type="checkbox" checked onchange="pick(${b.id},this.checked)"> Đang chơi lượt này</label>`
-      :`<select class="mv" onchange="move(${b.id},this.value)">${Object.keys(SHELF).map(s=>`<option ${s===b.shelf?'selected':''}>${s}</option>`).join('')}</select>`}
+      :''}
+    ${S.tab&&!due?`<label class="ck"><input type="checkbox" checked onchange="move(${b.id},'')"> Ở kệ ${esc(S.tab)} (bỏ tick: chỉ còn ở Tất cả)</label>`:''}
+    ${S.tab==='Thanh lý'?`<button class="btn sm" onclick="delBook(${b.id})">🗑 Đã cho đi · Xoá</button>`:''}
   </div></div>`;
 }
 // Tick ở kệ Luân phiên -> sang Hay chơi (đánh dấu from_rot); bỏ tick -> về Luân phiên
