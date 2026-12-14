@@ -119,7 +119,7 @@ function card(b){
     ${!S.tab?'':b.shelf==='Luân phiên'?`<label class="ck"><input type="checkbox" onchange="pick(${b.id},this.checked)"> Cho lên kệ Hay chơi</label>`
       :due?`<label class="ck"><input type="checkbox" checked onchange="pick(${b.id},this.checked)"> Đang chơi lượt này</label>`
       :''}
-    ${S.tab&&!due?`<label class="ck"><input type="checkbox" checked onchange="move(${b.id},'')"> Ở kệ ${esc(S.tab)} (bỏ tick: chỉ còn ở Tất cả)</label>`:''}
+    ${S.tab?`<select class="mv" onchange="move(${b.id},this.value)">${opts([['','🧸 Tất cả (bỏ khỏi kệ)'],...Object.keys(SHELF).map(s=>[s,s])],b.shelf)}</select>`:''}
     ${S.tab==='Thanh lý'?`<button class="btn sm" onclick="delBook(${b.id})">🗑 Đã cho đi · Xoá</button>`:''}
   </div></div>`;
 }
